@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "vi_distinct_phonemes": 39,
+    "vi_phoneme_tokens": 25620,
+    "model_inventory_size": 154,
+    "n_sentences": 20,
+    "RAW": {
+      "tot": 1052,
+      "ood": 53,
+      "oov": 0,
+      "ood_rate_pct": 5.04,
+      "oov_rate_pct": 0.0
+    },
+    "NORM": {
+      "tot": 1103,
+      "ood": 3,
+      "oov": 0,
+      "ood_rate_pct": 0.27,
+      "oov_rate_pct": 0.0
+    },
+    "top_ood_symbols_raw": [
+      [
+        "d",
+        10
+      ],
+      [
+        "7",
+        9
+      ],
+      [
+        "ʊ",
+        8
+      ],
+      [
+        "ɹ",
+        8
+      ],
+      [
+        "ʌ",
+        4
+      ],
+      [
+        "ɑ",
+        4
+      ],
+      [
+        "ʒ",
+        4
+      ],
+      [
+        "ɒ",
+        3
+      ],
+      [
+        "ð",
+        1
+      ],
+      [
+        "θ",
+        1
+      ],
+      [
+        "ɡ",
+        1
+      ]
+    ]
+  },
+  "per_sentence": [
+    {
+      "raw_text": "Hệ thống đang kiểm tra BMS, phát hiện lỗi Overcurrent trên đường nguồn 24V.",
+      "norm_text": "Hệ thống đang kiểm tra bi em ét, phát hiện lỗi ô vơ cơ rần trên đường nguồn hai mươi tư vôn.",
+      "phonemes_raw": 84,
+      "ood_raw": 4,
+      "ood_rate_raw_pct": 4.8,
+      "phonemes_norm": 82,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "7",
+        "ɹ",
+        "ʊ",
+        "ʌ"
+      ]
+    },
+    {
+      "raw_text": "Mã lỗi CAN bus communication timeout.",
+      "norm_text": "Mã lỗi xi ây en bát cơ miu ni kê sần tai mao.",
+      "phonemes_raw": 41,
+      "ood_raw": 2,
+      "ood_rate_raw_pct": 4.9,
+      "phonemes_norm": 43,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ʊ",
+        "ʌ"
+      ]
+    },
+    {
+      "raw_text": "Cảnh báo: nhiệt độ pin cao, dòng charging vượt 100A.",
+      "norm_text": "Cảnh báo: nhiệt độ pin cao, dòng cha ging vượt một trăm am pe.",
+      "phonemes_raw": 54,
+      "ood_raw": 3,
+      "ood_rate_raw_pct": 5.6,
+      "phonemes_norm": 55,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "d",
+        "ɑ",
+        "ʒ"
+      ]
+    },
+    {
+      "raw_text": "SOC còn 20%, vui lòng sạc trước khi đi tiếp.",
+      "norm_text": "ét ô xi còn hai mươi phần trăm, vui lòng sạc trước khi đi tiếp.",
+      "phonemes_raw": 53,
+      "ood_raw": 2,
+      "ood_rate_raw_pct": 3.8,
+      "phonemes_norm": 55,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "7"
+      ]
+    },
+    {
+      "raw_text": "Phát hiện lỗi sensor nhiệt độ ở module pin số 3.",
+      "norm_text": "Phát hiện lỗi sen sơ nhiệt độ ở mô đun pin số ba.",
+      "phonemes_raw": 48,
+      "ood_raw": 2,
+      "ood_rate_raw_pct": 4.2,
+      "phonemes_norm": 47,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "d",
+        "ɒ"
+      ]
+    },
+    {
+      "raw_text": "Mất tín hiệu từ motor controller, hệ thống chuyển sang chế độ standby.",
+      "norm_text": "Mất tín hiệu từ mô tơ cơn trâu lơ, hệ thống chuyển sang chế độ sì ten bai.",
+      "phonemes_raw": 66,
+      "ood_raw": 4,
+      "ood_rate_raw_pct": 6.1,
+      "phonemes_norm": 73,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "d",
+        "ɹ",
+        "ʊ"
+      ]
+    },
+    {
+      "raw_text": "Cảnh báo Overvoltage trên bus 400V, ngắt sạc khẩn cấp.",
+      "norm_text": "Cảnh báo ô vơ vôn tịch trên bát bốn trăm vôn, ngắt sạc khẩn cấp.",
+      "phonemes_raw": 56,
+      "ood_raw": 5,
+      "ood_rate_raw_pct": 8.9,
+      "phonemes_norm": 60,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "d",
+        "ʊ",
+        "ʌ",
+        "ʒ"
+      ]
+    },
+    {
+      "raw_text": "Firmware module ECU đang update, không tắt nguồn.",
+      "norm_text": "phơm goe mô đun i xi diu đang úp đệt, không tắt nguồn.",
+      "phonemes_raw": 42,
+      "ood_raw": 4,
+      "ood_rate_raw_pct": 9.5,
+      "phonemes_norm": 44,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "d",
+        "ɒ",
+        "ʌ"
+      ]
+    },
+    {
+      "raw_text": "Lỗi CAN timeout, vui lòng restart hệ thống.",
+      "norm_text": "Lỗi xi ây en tai mao, vui lòng ri sờ tạt hệ thống.",
+      "phonemes_raw": 41,
+      "ood_raw": 3,
+      "ood_rate_raw_pct": 7.3,
+      "phonemes_norm": 46,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ɑ",
+        "ɹ",
+        "ʊ"
+      ]
+    },
+    {
+      "raw_text": "Hệ thống regen braking hoạt động, thu hồi 1.5kWh.",
+      "norm_text": "Hệ thống ri gen brê king hoạt động, thu hồi một phẩy năm ki lô oát giờ.",
+      "phonemes_raw": 59,
+      "ood_raw": 4,
+      "ood_rate_raw_pct": 6.8,
+      "phonemes_norm": 62,
+      "ood_norm": 2,
+      "ood_rate_norm_pct": 3.2,
+      "ood_symbols_raw": [
+        "d",
+        "ɹ",
+        "ʒ"
+      ]
+    },
+    {
+      "raw_text": "Cảnh báo: áp suất lốp thấp, còn 2.1 bar.",
+      "norm_text": "Cảnh báo: áp suất lốp thấp, còn hai phẩy một ba.",
+      "phonemes_raw": 43,
+      "ood_raw": 1,
+      "ood_rate_raw_pct": 2.3,
+      "phonemes_norm": 47,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ɑ"
+      ]
+    },
+    {
+      "raw_text": "GPS mất tín hiệu, tốc độ hiển thị có thể sai lệch.",
+      "norm_text": "giê pi ét mất tín hiệu, tốc độ hiển thị có thể sai lệch.",
+      "phonemes_raw": 53,
+      "ood_raw": 2,
+      "ood_rate_raw_pct": 3.8,
+      "phonemes_norm": 53,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "7",
+        "ð"
+      ]
+    },
+    {
+      "raw_text": "Inverter báo lỗi Overheat, công suất giảm còn 80%.",
+      "norm_text": "in vơ tơ báo lỗi ô vơ hít, công suất giảm còn tám mươi phần trăm.",
+      "phonemes_raw": 62,
+      "ood_raw": 3,
+      "ood_rate_raw_pct": 4.8,
+      "phonemes_norm": 63,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "7",
+        "ʊ"
+      ]
+    },
+    {
+      "raw_text": "Kết nối Bluetooth thất bại, vui lòng thử lại.",
+      "norm_text": "Kết nối bờ lu tút thất bại, vui lòng thử lại.",
+      "phonemes_raw": 42,
+      "ood_raw": 1,
+      "ood_rate_raw_pct": 2.4,
+      "phonemes_norm": 46,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "θ"
+      ]
+    },
+    {
+      "raw_text": "Pin ở mức critical, còn 5%, tốc độ giới hạn 30km/h.",
+      "norm_text": "Pin ở mức cri ti cồ, còn năm phần trăm, tốc độ giới hạn ba mươi ki lô mét trên giờ.",
+      "phonemes_raw": 72,
+      "ood_raw": 3,
+      "ood_rate_raw_pct": 4.2,
+      "phonemes_norm": 77,
+      "ood_norm": 1,
+      "ood_rate_norm_pct": 1.3,
+      "ood_symbols_raw": [
+        "7",
+        "ɹ"
+      ]
+    },
+    {
+      "raw_text": "ABS sensor bánh trước báo lỗi signal.",
+      "norm_text": "ây bi ét sen sơ bánh trước báo lỗi sích nồ.",
+      "phonemes_raw": 37,
+      "ood_raw": 1,
+      "ood_rate_raw_pct": 2.7,
+      "phonemes_norm": 40,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ɡ"
+      ]
+    },
+    {
+      "raw_text": "Mức điện áp battery thấp, chỉ còn 11.5V.",
+      "norm_text": "Mức điện áp be tơ ri thấp, chỉ còn mười một phẩy năm vôn.",
+      "phonemes_raw": 46,
+      "ood_raw": 1,
+      "ood_rate_raw_pct": 2.2,
+      "phonemes_norm": 53,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ɹ"
+      ]
+    },
+    {
+      "raw_text": "Module sạc DC fast charging đạt 150kW.",
+      "norm_text": "mô đun sạc đi xi phát cha ging đạt một trăm năm mươi ki lô oát.",
+      "phonemes_raw": 60,
+      "ood_raw": 7,
+      "ood_rate_raw_pct": 11.7,
+      "phonemes_norm": 58,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "7",
+        "d",
+        "ɑ",
+        "ɒ",
+        "ʒ"
+      ]
+    },
+    {
+      "raw_text": "Lỗi firmware checksum, hệ thống sẽ reset sau 5 giây.",
+      "norm_text": "Lỗi phơm goe chếch sằm, hệ thống sẽ ri sét sau năm giây.",
+      "phonemes_raw": 42,
+      "ood_raw": 1,
+      "ood_rate_raw_pct": 2.4,
+      "phonemes_norm": 46,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": [
+        "ɹ"
+      ]
+    },
+    {
+      "raw_text": "Cảm biến O2 báo giá trị bất thường, kiểm tra ECU.",
+      "norm_text": "Cảm biến O2 báo giá trị bất thường, kiểm tra i xi diu.",
+      "phonemes_raw": 51,
+      "ood_raw": 0,
+      "ood_rate_raw_pct": 0.0,
+      "phonemes_norm": 53,
+      "ood_norm": 0,
+      "ood_rate_norm_pct": 0.0,
+      "ood_symbols_raw": []
+    }
+  ]
+}

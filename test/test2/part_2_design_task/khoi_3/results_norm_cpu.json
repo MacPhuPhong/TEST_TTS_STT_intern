@@ -1,0 +1,243 @@
+{
+  "normalizer": {
+    "repeat_per_sentence": 2000,
+    "best_of": 3,
+    "median_us_per_sentence": 66.91,
+    "mean_us_per_sentence": 67.51,
+    "max_us_per_sentence": 99.6,
+    "throughput_sentences_per_sec": 14812,
+    "per_sentence": [
+      {
+        "text": "Hệ thống đang kiểm tra BMS, phát hiện lỗi Overcurrent trên đường nguồn 24V.",
+        "chars": 75,
+        "us_per_call": 99.6
+      },
+      {
+        "text": "Mã lỗi CAN bus communication timeout.",
+        "chars": 37,
+        "us_per_call": 43.78
+      },
+      {
+        "text": "Cảnh báo: nhiệt độ pin cao, dòng charging vượt 100A.",
+        "chars": 52,
+        "us_per_call": 78.72
+      },
+      {
+        "text": "SOC còn 20%, vui lòng sạc trước khi đi tiếp.",
+        "chars": 44,
+        "us_per_call": 78.24
+      },
+      {
+        "text": "Phát hiện lỗi sensor nhiệt độ ở module pin số 3.",
+        "chars": 48,
+        "us_per_call": 77.94
+      },
+      {
+        "text": "Mất tín hiệu từ motor controller, hệ thống chuyển sang chế độ standby.",
+        "chars": 70,
+        "us_per_call": 83.07
+      },
+      {
+        "text": "Cảnh báo Overvoltage trên bus 400V, ngắt sạc khẩn cấp.",
+        "chars": 54,
+        "us_per_call": 67.74
+      },
+      {
+        "text": "Firmware module ECU đang update, không tắt nguồn.",
+        "chars": 49,
+        "us_per_call": 55.03
+      },
+      {
+        "text": "Lỗi CAN timeout, vui lòng restart hệ thống.",
+        "chars": 43,
+        "us_per_call": 58.01
+      },
+      {
+        "text": "Hệ thống regen braking hoạt động, thu hồi 1.5kWh.",
+        "chars": 49,
+        "us_per_call": 72.15
+      },
+      {
+        "text": "Cảnh báo: áp suất lốp thấp, còn 2.1 bar.",
+        "chars": 40,
+        "us_per_call": 54.42
+      },
+      {
+        "text": "GPS mất tín hiệu, tốc độ hiển thị có thể sai lệch.",
+        "chars": 50,
+        "us_per_call": 74.27
+      },
+      {
+        "text": "Inverter báo lỗi Overheat, công suất giảm còn 80%.",
+        "chars": 50,
+        "us_per_call": 62.68
+      },
+      {
+        "text": "Kết nối Bluetooth thất bại, vui lòng thử lại.",
+        "chars": 45,
+        "us_per_call": 57.99
+      },
+      {
+        "text": "Pin ở mức critical, còn 5%, tốc độ giới hạn 30km/h.",
+        "chars": 51,
+        "us_per_call": 84.21
+      },
+      {
+        "text": "ABS sensor bánh trước báo lỗi signal.",
+        "chars": 37,
+        "us_per_call": 44.71
+      },
+      {
+        "text": "Mức điện áp battery thấp, chỉ còn 11.5V.",
+        "chars": 40,
+        "us_per_call": 58.56
+      },
+      {
+        "text": "Module sạc DC fast charging đạt 150kW.",
+        "chars": 38,
+        "us_per_call": 57.16
+      },
+      {
+        "text": "Lỗi firmware checksum, hệ thống sẽ reset sau 5 giây.",
+        "chars": 52,
+        "us_per_call": 75.87
+      },
+      {
+        "text": "Cảm biến O2 báo giá trị bất thường, kiểm tra ECU.",
+        "chars": 49,
+        "us_per_call": 66.09
+      }
+    ]
+  },
+  "tts": {
+    "best_of": 3,
+    "total_synth_s": 6.054,
+    "total_audio_s": 61.16,
+    "mean_synth_ms_per_sentence": 302.7,
+    "overall_rtf": 0.099,
+    "per_sentence": [
+      {
+        "text": "Hệ thống đang kiểm tra BMS, phát hiện lỗi Overcurrent trên đường nguồn 24V.",
+        "synth_ms": 440.3,
+        "audio_s": 4.46,
+        "rtf": 0.099
+      },
+      {
+        "text": "Mã lỗi CAN bus communication timeout.",
+        "synth_ms": 236.5,
+        "audio_s": 2.45,
+        "rtf": 0.097
+      },
+      {
+        "text": "Cảnh báo: nhiệt độ pin cao, dòng charging vượt 100A.",
+        "synth_ms": 296.9,
+        "audio_s": 3.03,
+        "rtf": 0.098
+      },
+      {
+        "text": "SOC còn 20%, vui lòng sạc trước khi đi tiếp.",
+        "synth_ms": 310.0,
+        "audio_s": 3.24,
+        "rtf": 0.096
+      },
+      {
+        "text": "Phát hiện lỗi sensor nhiệt độ ở module pin số 3.",
+        "synth_ms": 238.3,
+        "audio_s": 2.4,
+        "rtf": 0.099
+      },
+      {
+        "text": "Mất tín hiệu từ motor controller, hệ thống chuyển sang chế độ standby.",
+        "synth_ms": 388.0,
+        "audio_s": 3.94,
+        "rtf": 0.099
+      },
+      {
+        "text": "Cảnh báo Overvoltage trên bus 400V, ngắt sạc khẩn cấp.",
+        "synth_ms": 309.9,
+        "audio_s": 3.22,
+        "rtf": 0.096
+      },
+      {
+        "text": "Firmware module ECU đang update, không tắt nguồn.",
+        "synth_ms": 256.1,
+        "audio_s": 2.59,
+        "rtf": 0.099
+      },
+      {
+        "text": "Lỗi CAN timeout, vui lòng restart hệ thống.",
+        "synth_ms": 262.2,
+        "audio_s": 2.65,
+        "rtf": 0.099
+      },
+      {
+        "text": "Hệ thống regen braking hoạt động, thu hồi 1.5kWh.",
+        "synth_ms": 336.7,
+        "audio_s": 3.45,
+        "rtf": 0.098
+      },
+      {
+        "text": "Cảnh báo: áp suất lốp thấp, còn 2.1 bar.",
+        "synth_ms": 242.1,
+        "audio_s": 2.4,
+        "rtf": 0.101
+      },
+      {
+        "text": "GPS mất tín hiệu, tốc độ hiển thị có thể sai lệch.",
+        "synth_ms": 280.4,
+        "audio_s": 2.83,
+        "rtf": 0.099
+      },
+      {
+        "text": "Inverter báo lỗi Overheat, công suất giảm còn 80%.",
+        "synth_ms": 344.3,
+        "audio_s": 3.47,
+        "rtf": 0.099
+      },
+      {
+        "text": "Kết nối Bluetooth thất bại, vui lòng thử lại.",
+        "synth_ms": 216.5,
+        "audio_s": 2.15,
+        "rtf": 0.101
+      },
+      {
+        "text": "Pin ở mức critical, còn 5%, tốc độ giới hạn 30km/h.",
+        "synth_ms": 480.8,
+        "audio_s": 4.7,
+        "rtf": 0.102
+      },
+      {
+        "text": "ABS sensor bánh trước báo lỗi signal.",
+        "synth_ms": 222.9,
+        "audio_s": 2.22,
+        "rtf": 0.101
+      },
+      {
+        "text": "Mức điện áp battery thấp, chỉ còn 11.5V.",
+        "synth_ms": 307.7,
+        "audio_s": 3.12,
+        "rtf": 0.099
+      },
+      {
+        "text": "Module sạc DC fast charging đạt 150kW.",
+        "synth_ms": 282.5,
+        "audio_s": 2.81,
+        "rtf": 0.101
+      },
+      {
+        "text": "Lỗi firmware checksum, hệ thống sẽ reset sau 5 giây.",
+        "synth_ms": 300.1,
+        "audio_s": 3.02,
+        "rtf": 0.099
+      },
+      {
+        "text": "Cảm biến O2 báo giá trị bất thường, kiểm tra ECU.",
+        "synth_ms": 301.3,
+        "audio_s": 3.02,
+        "rtf": 0.1
+      }
+    ]
+  },
+  "norm_over_synth_pct": 0.0223,
+  "synth_over_norm_x": 4483
+}

@@ -1,0 +1,73 @@
+{
+  "n_files": 30,
+  "noise_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "note": "nhiễu tổng hợp đúng bản chất (tonal/phi-dừng); xem caveat trong tài liệu",
+  "results": [
+    {
+      "config": "silero@0.5",
+      "speech_detect_pct": 86.2,
+      "false_trigger_engine_pct": 0.0,
+      "false_trigger_wind_pct": 0.0,
+      "false_trigger_horn_pct": 0.0,
+      "false_trigger_avg_pct": 0.0,
+      "recall_snr5_pct": 84.6,
+      "recall_snr0_pct": 84.6
+    },
+    {
+      "config": "silero@0.3",
+      "speech_detect_pct": 87.2,
+      "false_trigger_engine_pct": 0.0,
+      "false_trigger_wind_pct": 0.0,
+      "false_trigger_horn_pct": 0.0,
+      "false_trigger_avg_pct": 0.0,
+      "recall_snr5_pct": 86.0,
+      "recall_snr0_pct": 85.9
+    },
+    {
+      "config": "webrtc_mode0",
+      "speech_detect_pct": 93.9,
+      "false_trigger_engine_pct": 100.0,
+      "false_trigger_wind_pct": 99.4,
+      "false_trigger_horn_pct": 100.0,
+      "false_trigger_avg_pct": 99.8,
+      "recall_snr5_pct": 100.0,
+      "recall_snr0_pct": 100.0
+    },
+    {
+      "config": "webrtc_mode1",
+      "speech_detect_pct": 93.5,
+      "false_trigger_engine_pct": 100.0,
+      "false_trigger_wind_pct": 96.9,
+      "false_trigger_horn_pct": 100.0,
+      "false_trigger_avg_pct": 99.0,
+      "recall_snr5_pct": 100.0,
+      "recall_snr0_pct": 100.0
+    },
+    {
+      "config": "webrtc_mode2",
+      "speech_detect_pct": 91.0,
+      "false_trigger_engine_pct": 100.0,
+      "false_trigger_wind_pct": 94.1,
+      "false_trigger_horn_pct": 100.0,
+      "false_trigger_avg_pct": 98.0,
+      "recall_snr5_pct": 100.0,
+      "recall_snr0_pct": 100.0
+    },
+    {
+      "config": "webrtc_mode3",
+      "speech_detect_pct": 85.3,
+      "false_trigger_engine_pct": 99.3,
+      "false_trigger_wind_pct": 17.0,
+      "false_trigger_horn_pct": 100.0,
+      "false_trigger_avg_pct": 72.1,
+      "recall_snr5_pct": 89.8,
+      "recall_snr0_pct": 99.4
+    }
+  ]
+}

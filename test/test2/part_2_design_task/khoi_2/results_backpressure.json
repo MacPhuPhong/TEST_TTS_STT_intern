@@ -1,0 +1,49 @@
+{
+  "config": {
+    "produce_per_s": 200.0,
+    "consume_per_s": 50.0,
+    "seg_kb": 187.5,
+    "duration_s": 5.0
+  },
+  "rows": [
+    {
+      "policy": "unbounded (maxsize=0)",
+      "produced": 1002,
+      "processed": 248,
+      "dropped": 0,
+      "qsize_max": 754,
+      "rss_start_mb": 39.5,
+      "rss_peak_mb": 79.3,
+      "rss_growth_mb": 39.8,
+      "staleness_p50_ms": 1884.0,
+      "staleness_p95_ms": 3570.2,
+      "staleness_max_ms": 3752.9
+    },
+    {
+      "policy": "drop_old (maxsize=8)",
+      "produced": 1002,
+      "processed": 248,
+      "dropped": 746,
+      "qsize_max": 8,
+      "rss_start_mb": 79.4,
+      "rss_peak_mb": 81.0,
+      "rss_growth_mb": 1.6,
+      "staleness_p50_ms": 37.1,
+      "staleness_p95_ms": 39.7,
+      "staleness_max_ms": 40.2
+    },
+    {
+      "policy": "block (maxsize=8)",
+      "produced": 256,
+      "processed": 247,
+      "dropped": 0,
+      "qsize_max": 8,
+      "rss_start_mb": 81.0,
+      "rss_peak_mb": 81.0,
+      "rss_growth_mb": 0.0,
+      "staleness_p50_ms": 182.5,
+      "staleness_p95_ms": 183.2,
+      "staleness_max_ms": 183.6
+    }
+  ]
+}

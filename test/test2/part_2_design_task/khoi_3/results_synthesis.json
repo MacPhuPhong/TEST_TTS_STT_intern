@@ -1,0 +1,94 @@
+{
+  "demo": [
+    {
+      "name": "01_bms_overcurrent",
+      "raw_text": "Hệ thống đang kiểm tra BMS, phát hiện lỗi Overcurrent trên đường nguồn 24V.",
+      "norm_text": "Hệ thống đang kiểm tra bi em ét, phát hiện lỗi ô vơ cơ rần trên đường nguồn hai mươi tư vôn.",
+      "raw": {
+        "audio_s": 4.27,
+        "synth_ms": 572.2,
+        "ood_phonemes": 4,
+        "phonemes": "hˈe6 tˈoɜŋ ɗˌaːŋ kˈiɛ4m tʃˈaː bˌeˌɛməː2ˈɛɜs, fˈaːɜt̪ hˈiɛ6n lˈo5j ˌəʊvəkˈʌɹənt tʃˈen ɗˈyə2ŋ ŋˈuə2n hˈaːɪ mˈyə7jbˈoɜn vˈe."
+      },
+      "norm": {
+        "audio_s": 4.34,
+        "synth_ms": 546.2,
+        "ood_phonemes": 0,
+        "phonemes": "hˈe6 tˈoɜŋ ɗˌaːŋ kˈiɛ4m tʃˈaː bˈi ˈɛm ˈɛɜt̪, fˈaːɜt̪ hˈiɛ6n lˈo5j ˈo vˈəː kˈəː zˈə2n tʃˈen ɗˈyə2ŋ ŋˈuə2n hˈaːj mˈyəj t̪ˈy vˈon."
+      }
+    },
+    {
+      "name": "02_can_bus_timeout",
+      "raw_text": "Mã lỗi CAN bus communication timeout.",
+      "norm_text": "Mã lỗi xi ây en bát cơ miu ni kê sần tai mao.",
+      "raw": {
+        "audio_s": 2.05,
+        "synth_ms": 233.7,
+        "ood_phonemes": 2,
+        "phonemes": "mˈaː5 lˈo5j sˌeˌaːˈɛnəː2 bˈʌs kəmjˌuːnɪkˈeɪʃən tˈaɪmaʊt."
+      },
+      "norm": {
+        "audio_s": 2.41,
+        "synth_ms": 268.5,
+        "ood_phonemes": 0,
+        "phonemes": "mˈaː5 lˈo5j sˈi ˈəɪ ˈɛn bˈaːɜt̪ kˈəː mˈiw nˈi kˈe sˈə2n t̪ˈaːj mˈaːw."
+      }
+    },
+    {
+      "name": "03_soc_charge",
+      "raw_text": "SOC còn 20%, dòng charging vượt 100A.",
+      "norm_text": "ét ô xi còn hai mươi phần trăm, dòng cha ging vượt một trăm am pe.",
+      "raw": {
+        "audio_s": 2.74,
+        "synth_ms": 319.0,
+        "ood_phonemes": 5,
+        "phonemes": "sˈɔk kˌɔ2n hˈaːɪ mˈyə7j fˈə2ntʃˈa7m, zˈɔ2ŋ tʃˈɑːdʒɪŋ vˈyə6t̪ mˈo6t̪tʃˈam ˈaː."
+      },
+      "norm": {
+        "audio_s": 3.18,
+        "synth_ms": 373.4,
+        "ood_phonemes": 0,
+        "phonemes": "ˈɛɜt̪ ˈo sˈi kˌɔ2n hˈaːj mˈyəj fˈə2n tʃˈam, zˈɔ2ŋ tʃˈaː zŋ vˈyə6t̪ mˈo6t̪ tʃˈam ˈaːm pˈɛ."
+      }
+    },
+    {
+      "name": "04_overvoltage",
+      "raw_text": "Cảnh báo Overvoltage trên bus 400V, ngắt sạc khẩn cấp.",
+      "norm_text": "Cảnh báo ô vơ vôn tịch trên bát bốn trăm vôn, ngắt sạc khẩn cấp.",
+      "raw": {
+        "audio_s": 2.84,
+        "synth_ms": 313.3,
+        "ood_phonemes": 5,
+        "phonemes": "kˈe-4ɲ bˈaːɜw ˌəʊvəvˈəʊltɪdʒ tʃˈen bˈʌs bˈoɜntʃˈam vˈe, ŋˈaɜt̪ sˈaː6c xˈə4n kˈəɜp."
+      },
+      "norm": {
+        "audio_s": 3.19,
+        "synth_ms": 345.2,
+        "ood_phonemes": 0,
+        "phonemes": "kˈe-4ɲ bˈaːɜw ˈo vˈəː vˈon t̪ˈi6c tʃˈen bˈaːɜt̪ bˈoɜn tʃˈam vˈon, ŋˈaɜt̪ sˈaː6c xˈə4n kˈəɜp."
+      }
+    }
+  ],
+  "prosody_length_scale": [
+    {
+      "label": "nhanh/khẩn cấp",
+      "length_scale": 0.8,
+      "audio_s": 3.0,
+      "synth_ms": 312.2
+    },
+    {
+      "label": "bình thường",
+      "length_scale": 1.0,
+      "audio_s": 3.18,
+      "synth_ms": 347.0
+    },
+    {
+      "label": "chậm/rõ",
+      "length_scale": 1.25,
+      "audio_s": 3.44,
+      "synth_ms": 355.9
+    }
+  ],
+  "sample_rate": 22050,
+  "note": "length_scale chỉ đổi thời lượng audio; thời gian suy luận ~không đổi -> điều khiển tốc độ KHÔNG tốn thêm inference."
+}

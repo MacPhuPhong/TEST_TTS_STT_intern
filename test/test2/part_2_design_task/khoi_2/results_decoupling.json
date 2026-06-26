@@ -1,0 +1,132 @@
+{
+  "config": {
+    "n_utt": 6,
+    "timeline_s": 25.14,
+    "gap_s": 0.3,
+    "buffer_frames": 8,
+    "asr": "faster-whisper tiny int8, 2 threads"
+  },
+  "single_thread": {
+    "wall_s": 25.86756126099499,
+    "device": {
+      "produced": 785,
+      "consumed": 709,
+      "dropped": 76,
+      "buffer_max": 8
+    },
+    "segments_emitted": 3,
+    "segments_transcribed": 3,
+    "cpu_total_s": 0.7548561090000001,
+    "latency_ms": [
+      1536.8,
+      1435.0,
+      968.6
+    ],
+    "speech_loss": [
+      {
+        "utt": 0,
+        "dur_s": 3.58,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 1,
+        "dur_s": 3.65,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 2,
+        "dur_s": 3.94,
+        "frames_lost": 40,
+        "ms_lost": 1280.0
+      },
+      {
+        "utt": 3,
+        "dur_s": 3.46,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 4,
+        "dur_s": 3.97,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 5,
+        "dur_s": 3.84,
+        "frames_lost": 36,
+        "ms_lost": 1152.0
+      }
+    ],
+    "total_ms_lost": 2432.0
+  },
+  "producer_consumer": {
+    "wall_s": 25.93979374502669,
+    "device": {
+      "produced": 785,
+      "consumed": 785,
+      "dropped": 0,
+      "buffer_max": 1
+    },
+    "segments_emitted": 4,
+    "segments_transcribed": 4,
+    "enqueued": 4,
+    "dropped_backpressure": 0,
+    "qsize_max": 1,
+    "cpu_producer_s": 0.8066413840000001,
+    "cpu_consumer_s": 0.043501197,
+    "latency_ms": [
+      1515.6,
+      1304.6,
+      1404.1,
+      1042.4
+    ],
+    "queue_wait_ms": [
+      0.1,
+      364.3,
+      0.3,
+      0.1
+    ],
+    "speech_loss": [
+      {
+        "utt": 0,
+        "dur_s": 3.58,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 1,
+        "dur_s": 3.65,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 2,
+        "dur_s": 3.94,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 3,
+        "dur_s": 3.46,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 4,
+        "dur_s": 3.97,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      },
+      {
+        "utt": 5,
+        "dur_s": 3.84,
+        "frames_lost": 0,
+        "ms_lost": 0.0
+      }
+    ],
+    "total_ms_lost": 0.0
+  }
+}

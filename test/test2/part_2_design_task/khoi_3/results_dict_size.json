@@ -1,0 +1,21 @@
+{
+  "cmudict": {
+    "available": true,
+    "bytes": 3618488,
+    "entries": 135166,
+    "source": "cmusphinx/cmudict (chuẩn G2P tiếng Anh)"
+  },
+  "espeak": {
+    "en_dict": 168204,
+    "vi_dict": 52608
+  },
+  "rule_table": {
+    "bytes_utf8": 2910,
+    "entries_total": 139,
+    "english_lexicon_entries": 82,
+    "letter_table_entries": 26,
+    "unit_table_entries": 31
+  },
+  "ratio_cmudict_over_ruletable": 1243.5,
+  "ratio_espeak_en_over_ruletable": 57.8
+}

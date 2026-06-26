@@ -1,0 +1,42 @@
+{
+  "chunk_samples": 512,
+  "functional": {
+    "file_dur_s": 10.03,
+    "n_segments": 3,
+    "segment_durs_s": [
+      1.44,
+      3.68,
+      1.86
+    ],
+    "total_speech_s": 6.98
+  },
+  "ringbuffer": {
+    "design": "RingBuffer (fixed)",
+    "ring_seconds": 3.0,
+    "n_chunks": 200000,
+    "sim_audio_hours": 1.78,
+    "rss_before_mb": 67.88,
+    "rss_after_mb": 67.91,
+    "drift_mb": 0.023,
+    "slope_mb_per_1000chunks": 0.0001,
+    "extrapolated_mb_per_hour": 0.0114
+  },
+  "unbounded_list": {
+    "design": "list.append (unbounded)",
+    "n_chunks": 120000,
+    "sim_audio_hours": 1.07,
+    "rss_before_mb": 68.86,
+    "rss_after_mb": 306.32,
+    "growth_mb": 237.45,
+    "slope_mb_per_1000chunks": 2.0751,
+    "extrapolated_mb_per_hour": 233.5,
+    "theoretical_mb_per_hour": 230.4
+  },
+  "throughput": {
+    "writes": 500000,
+    "wall_s": 0.3828,
+    "writes_per_sec": 1306250,
+    "us_per_write": 0.7655,
+    "realtime_headroom_x": 41800.0
+  }
+}

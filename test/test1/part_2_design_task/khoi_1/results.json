@@ -1,0 +1,180 @@
+{
+  "float32": {
+    "wer": 32.08430913348946,
+    "rtf": 0.2065386987959,
+    "proc_sec": 27.632812511903467,
+    "audio_sec": 133.79000000000002
+  },
+  "int8": {
+    "wer": 33.021077283372364,
+    "rtf": 0.15021571822258276,
+    "proc_sec": 20.09736094099935,
+    "audio_sec": 133.79000000000002
+  },
+  "detail": {
+    "float32": [
+      [
+        "nước mỹ các doanh nghiệp mỹ chẳng lẽ đã quên không nhớ tới họ sao",
+        "nước mỹ các doanh nghiệp mỹ chẳng với át đá quyền không nhớ tới họ sau"
+      ],
+      [
+        "ông nguyễn văn châu giám đốc sở y tế cho biết đây là một yếu tố cần quan tâm và kiểm tra giám sát",
+        "hôm nguyễn văn châu giám đốc sợ ý tế cho biết đây nằm một yếu tố cần quan tâm và kếm trà giám sát"
+      ],
+      [
+        "phải chà đi xát lại nhiều lần để đường và bột thấm lẫn vào nhau",
+        "phải chạy đi xanh lại nhiều nần để đường bột thấm lẫn vào nhau"
+      ],
+      [
+        "là một nhân viên cẩn thận có nghĩa là bạn cần phải có khả năng quản lý tốt có trách nhiệm cao",
+        "nằm một nhân viên cẩn thận có nghĩa là bản cần phải có khả năng quà nghĩ tôi chẳng nhận cao"
+      ],
+      [
+        "bạn cũng cần lưu ý các sai sót phải được bổ sung chỉnh sửa trước khi bước vào thi",
+        "bạn cũng cần nếu ý các sai sốt phải được bộ xung chính sở trước khi bước vào thị"
+      ],
+      [
+        "ông bạn ấy bảo mình dại vì nếu mình không trả cái nhà ở khu biệt thự trung tự thì bây giờ đã có hàng ngàn cây vàng",
+        "ông bạn ấy bảo mình dài vì nếu mình không chả cái nhà khu biệt thử chung tự thì bây giờ đã có hàng ngàn cây vang"
+      ],
+      [
+        "sống với lính kỷ luật nghiêm ngặt nhưng trí bảo ở trong đồn cảm thấy rất thoải mái",
+        "sống với lính kiến lo tính nghiệm nhập nhưng chỉ bảo ở trong đồn cảm thấy rất thải máy"
+      ],
+      [
+        "chụp hình quay phim luôn được phát huy tối đa trong mọi hoàn cảnh có thể",
+        "chủ phình quay phía nguồn được phát phía tối đây trong ngoài hoàn cảnh có thể"
+      ],
+      [
+        "hiện cơ quan chức năng huyện đông sơn đang tiến hành điều tra làm rõ nguyên nhân gây ra vụ tai nạn lao động nêu trên",
+        "khi hệnh cơ quan trức năng huyện đông sân đang tiến hành điều tra nằm gióng huyên nhân gây ra vụ tay nạn nó đồng nêu trên"
+      ],
+      [
+        "sau vài ngày vinh biết cô gái đang thuê nhà ở láng trung và làm tiếp viên ở một quán hát trên đường bưởi",
+        "sau vài ngày vinh biết cố gái đang thầy ở nhà lắng chung và nằm tiếp viên một quán hát trên đường bởi"
+      ],
+      [
+        "người phụ nữ đó không khỏi xúc động khi nghe mẹ tôi nói chân thành như thế bà đưa tay ra nhận lấy tờ bạc",
+        "người phụ nước đó không khỏi xúc động khi nghe mẹ tôi nói chân thành như thế bà đưa tay ra nhận nấy tờ bác"
+      ],
+      [
+        "ngay cả việc dám đứng trước bá quan thiên hạ mà hát đã là quá chuyên rồi",
+        "ngay cả việc giám đứng chức bá quan thiên hả mà hạp đang là qua chuyên rồi"
+      ],
+      [
+        "có trường hợp như gia đình bà nguyễn thị mai có đến bốn trụ cột thì cả bốn đều là thành viên đội đua thuyền",
+        "có trường hợp như gia đình bà nguyễn thịt mai có đến bốn chủ cột thì cả bốn đều nó thành viên đội đưa thuyên"
+      ],
+      [
+        "các báo ở sài gòn bấy giờ ra quá nhiều đều muốn bán báo cho chạy mặc dầu các ông chủ báo muốn mị dân",
+        "các báo ở sài gòn bây giờ ra quá nhiều điều muốn bán báo cho chảy mặt dầu các ông chủ báo muốn bị dân"
+      ],
+      [
+        "triển lãm thư pháp tập thơ nhật ký trong tù của chủ tịch hồ chí minh",
+        "chẹn lắm thư pháp bập thơ nhật ký trong tụ của hồ chí minh"
+      ],
+      [
+        "hội xoay viết máy nhật nói đang tìm cách mở rộng cuộc thi ra tầm vóc quốc tế nếu kiếm được nhà tài trợ",
+        "hồi xây viết mấy nhật nói đang tìm cách mở rộng cuộc thí ra tầm vác bước tế nếu kếm được nhà tài trợ"
+      ],
+      [
+        "dương thu mình trong mặc cảm hình như điều đó cũng ảnh hưởng tới việc học của em",
+        "dương thu mình trong mặt cảm hình như quá điều đó cũng an gần tới về khóc tập của em"
+      ],
+      [
+        "những nỗ lực ngoại giao nhằm giải quyết các vấn đề song phương còn tồn đọng đã được đẩy nhanh",
+        "những lỗ lực ngoại rau nhằm giải quyết các vấn đề sau phương còn tôn đồng đã được đấy nhé"
+      ],
+      [
+        "gần như đã trở thành thường lệ diễn ra vào mỗi năm học ở các địa phương từ cấp trường quận huyện đến cấp tỉnh thành rồi cấp quốc gia",
+        "gần như đã trở thành thường nè diễn ra và mỗi năm học các biểu phương từ cấp trường đến cấp huyện đến cấp tới những thành rồi đến cấp buc ra"
+      ],
+      [
+        "bạn bè kể rằng anh là một người trầm tính đứng đắn mê chụp ảnh và xe đua thể thao",
+        "bàn bia kẻ đang ánh nằm một người chăm tính đứng đánh mê chục ảnh và xe đua thẻ thao"
+      ]
+    ],
+    "int8": [
+      [
+        "nước mỹ các doanh nghiệp mỹ chẳng lẽ đã quên không nhớ tới họ sao",
+        "nước mỹ các doanh nghiệp mỹ chẳng ấy đã quyền không nhớ tới họ sau"
+      ],
+      [
+        "ông nguyễn văn châu giám đốc sở y tế cho biết đây là một yếu tố cần quan tâm và kiểm tra giám sát",
+        "hôm nguyễn văn châu giám đốc sợ ý tế cho biết đây nằm một yếu tố cần quan tâm và kếm trà giám sát"
+      ],
+      [
+        "phải chà đi xát lại nhiều lần để đường và bột thấm lẫn vào nhau",
+        "phải chạy đi xam lại nhiều nần để đường bột thấm lẫn vào nhau"
+      ],
+      [
+        "là một nhân viên cẩn thận có nghĩa là bạn cần phải có khả năng quản lý tốt có trách nhiệm cao",
+        "nằm một nhân viên gần thần có nghĩa là bạn cần phải có khả năng quà nghĩ tôi chẳng nhận cao"
+      ],
+      [
+        "bạn cũng cần lưu ý các sai sót phải được bổ sung chỉnh sửa trước khi bước vào thi",
+        "bạn cũng cần nếu ý các sai sốt phải được bộ xung chính sở trước khi bước vào thị"
+      ],
+      [
+        "ông bạn ấy bảo mình dại vì nếu mình không trả cái nhà ở khu biệt thự trung tự thì bây giờ đã có hàng ngàn cây vàng",
+        "ông bạn ấy bảo mình dài vì nếu mình không chả cái nhà khu biệt thử chung tự thì bây giờ đã có hàng ngàn cây vang"
+      ],
+      [
+        "sống với lính kỷ luật nghiêm ngặt nhưng trí bảo ở trong đồn cảm thấy rất thoải mái",
+        "sống với lính kiến lo tính nghiệm nhập nhưng chỉ bảo ở trong đồn cảm thấy rất thải máy"
+      ],
+      [
+        "chụp hình quay phim luôn được phát huy tối đa trong mọi hoàn cảnh có thể",
+        "chủ phình quay phía nguồn được phát phía tối đây trong ngoài hoàn cảnh có thể"
+      ],
+      [
+        "hiện cơ quan chức năng huyện đông sơn đang tiến hành điều tra làm rõ nguyên nhân gây ra vụ tai nạn lao động nêu trên",
+        "khi hệnh kết quán chức năng huyện đồng sương đang tiến hành điều tra nằm giống như nhân gây ra vụ tay nạn nó đồng nếu trên"
+      ],
+      [
+        "sau vài ngày vinh biết cô gái đang thuê nhà ở láng trung và làm tiếp viên ở một quán hát trên đường bưởi",
+        "sau vài ngày vinh biết cố gái đang thầy ở nhà lắng chung và nằm tiếp viên một quán hát trên đường bởi"
+      ],
+      [
+        "người phụ nữ đó không khỏi xúc động khi nghe mẹ tôi nói chân thành như thế bà đưa tay ra nhận lấy tờ bạc",
+        "người phụ nước đó không khỏi xúc động khi nghe mẹ tôi nói chân thành như thế bà đưa tay và nhận nấy tờ bác"
+      ],
+      [
+        "ngay cả việc dám đứng trước bá quan thiên hạ mà hát đã là quá chuyên rồi",
+        "ngay cả việc giám đứng trước bá quanh tiền hả mà hạp đăng lạc qua chuyên rồi"
+      ],
+      [
+        "có trường hợp như gia đình bà nguyễn thị mai có đến bốn trụ cột thì cả bốn đều là thành viên đội đua thuyền",
+        "có trường hợp như gia đình bằng quyến thịt mai có đến bốn chỗ cột thị cả bốn đều nó thành viên đội đưa thuyền"
+      ],
+      [
+        "các báo ở sài gòn bấy giờ ra quá nhiều đều muốn bán báo cho chạy mặc dầu các ông chủ báo muốn mị dân",
+        "các báo ở saigon bây giờ ra quá nhiều điều muốn bán báo cho chảy mặt dầu các ông chủ báo muốn bị dân"
+      ],
+      [
+        "triển lãm thư pháp tập thơ nhật ký trong tù của chủ tịch hồ chí minh",
+        "chẹn lắm thư pháp bập thơ nhật cái trong tụ của hồ chí minh"
+      ],
+      [
+        "hội xoay viết máy nhật nói đang tìm cách mở rộng cuộc thi ra tầm vóc quốc tế nếu kiếm được nhà tài trợ",
+        "hội sài viết máy nhật nói đang tìm cách mở rộng cuộc thi ra tầm vác buốt tế nếu kiếm được nhà tài trọt"
+      ],
+      [
+        "dương thu mình trong mặc cảm hình như điều đó cũng ảnh hưởng tới việc học của em",
+        "dương thù mình trong mặt cảm hình như quán điều đó cũng anh gần tới về khóc tập của em"
+      ],
+      [
+        "những nỗ lực ngoại giao nhằm giải quyết các vấn đề song phương còn tồn đọng đã được đẩy nhanh",
+        "những lỗ lực ngoại rau nhằm giải quyết các vấn đề sau phương còn tôn đồng đã được đẩy nhạc"
+      ],
+      [
+        "gần như đã trở thành thường lệ diễn ra vào mỗi năm học ở các địa phương từ cấp trường quận huyện đến cấp tỉnh thành rồi cấp quốc gia",
+        "gần như đã trở thành thường nè diễn ra và mỗi năm học các biểu phương từ cấp trường đến cấp huyện đến cấp tỉnh thành rồi đến cấp pức ra"
+      ],
+      [
+        "bạn bè kể rằng anh là một người trầm tính đứng đắn mê chụp ảnh và xe đua thể thao",
+        "bàn bè kẻ đang ánh nằm một người chăm tính đứng đánh mê chục ảnh và xe đua thẻ thao"
+      ]
+    ]
+  }
+}
